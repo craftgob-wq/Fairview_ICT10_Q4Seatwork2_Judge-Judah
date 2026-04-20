@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade 10 Classmates System</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+        body{ font-family: Arial, sans-serif; background:#f5f6fa; padding:20px; }
+        .container{ background:white; padding:20px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1); margin-bottom:20px; }
+        input{ width:95%; padding:10px; margin:8px 0; border-radius:5px; border:1px solid #ccc; }
+        button{ padding:12px; border:none; border-radius:5px; color:white; font-weight:bold; cursor:pointer; width:49%; }
+        .add{ background:#2e6cff; }
+        .show{ background:#1f7a3f; }
+        .output{ background:#fafafa; padding:15px; border-radius:8px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Grade 10 Classmates System</h2>
+        <input type="text" id="name" placeholder="Name">
+        <input type="text" id="section" placeholder="Section">
+        <input type="text" id="subject" placeholder="Favorite Subject">
+        <button class="add" py-click="add_classmate">Add Classmate</button>
+        <button class="show" py-click="show_classmates">Show List</button>
+    </div>
+    <div class="container">
+        <h3>Classmate List</h3>
+        Hi I am Judah from Ruby and I like Social Studies<br>
+        Hi I am Ely from Topaz and I like Math<br>
+        Hi I am Ethanol from Emerald and I like Science<br>
+        Hi I am Geofry from Sapphire and I like English<br>
+        <div id="output" class="output"></div>
+    </div>
+
+    <script type="py" src="./main.py"></script>
+</body>
+</html>
